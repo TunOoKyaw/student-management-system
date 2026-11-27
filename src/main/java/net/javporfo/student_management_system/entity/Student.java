@@ -24,5 +24,5 @@ public class Student {
     private String firstName;
     private String lastName;
     @Column (nullable = false, unique = true)
-    private String Email;
+    private String email;
 }
